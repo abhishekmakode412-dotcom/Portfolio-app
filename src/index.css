@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body{
+   -ms-overflow-style:none;
+   scrollbar-height:none;
+}
+body::-webkit-scrollbar{
+    display:none;
+}
+#About::-webkit-scrollbar{
+  display:none;
+}
+#about::-webkit-scrollbar{
+  display:none;
+}
